@@ -1,0 +1,83 @@
+{
+	"info": {
+		"name": "Smart Expense Tracker",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Expenses",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/expenses/",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["expenses", ""]
+				}
+			}
+		},
+		{
+			"name": "Add Expense",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Gym Membership\",\n    \"amount\": 45.00,\n    \"category\": \"Health\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/expenses/",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["expenses", ""]
+				}
+			}
+		},
+		{
+			"name": "Upload CSV",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": []
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/upload-csv/",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["upload-csv", ""]
+				}
+			}
+		},
+		{
+			"name": "Delete Expense",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/expenses/REPLACE_WITH_ID",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["expenses", "REPLACE_WITH_ID"]
+				}
+			}
+		}
+	]
+}

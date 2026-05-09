@@ -1,0 +1,4 @@
+.env
+exvenv/
+__pycache__/
+.pytest_cache/

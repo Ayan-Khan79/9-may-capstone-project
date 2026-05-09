@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+motor
+dnspython
+python-dotenv
+pydantic
+pydantic-settings
+python-multipart
+pytest
+pytest-asyncio
+httpx
